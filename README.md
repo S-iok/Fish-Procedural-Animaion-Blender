@@ -28,4 +28,4 @@ New states can be added by adding entries to the BEHAVIORS dictionary.
 
 ## External Help
 The 3d modeling was done entirely from scratch with no AI tool. 
-As for the scripting part, Claude code was used as time was running out.
+As for the scripting part, Claude code was used for help as time was running out.
